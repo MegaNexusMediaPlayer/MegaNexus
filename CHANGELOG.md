@@ -1,5 +1,32 @@
 # Changelog
 
+## 10.0.0
+
+RemotePlay on your phone, badges on every title, six themes and a deeper MegaSport.
+
+**RemotePlay — MegaNexus on your phone**
+- Scan the QR code on the TV and your phone is the remote: the keys, typing and the volume.
+- Browse MegaNexus, MegaIPTV, MegaSport, YouTube, Music, Plex, Jellyfin, Emby and Local Media on the phone and play on the TV — or tap *Watch here* and it plays on the phone itself, every format, straight from your debrid service.
+- It has its own licence: sign in once with an email code or your phone's QR code, 14 days free, then Lifetime on Ko-fi. That is what keeps MegaNexus going; everything on the TV stays free.
+
+**The look**
+- Six themes, each a whole look: Royal Neon (every device starts with it), Nexus Blue, Midnight OLED, Ember, Aurora and Crimson Velvet. Icon packs (Classic, Apple TV, Retro, Neon) in the theme's two colours.
+- Badges on every title: what it is, its genres in their own colours, Ongoing / Tomorrow, the episode's, season's and series' dates and the time left. Three styles: Text only (the default), Pills or Soft.
+- Trending now on TMDB on MegaNexus' top row. The HUB shows trending or a picture of your own; the screensaver keeps its own pictures.
+- Smooth animations, on for everyone: a title's page grows out of its card and back into it; Top 10 cards grow in place.
+- A loading screen for every app, the Calendar's days as date tiles, bigger posters and a search in sections in Music.
+
+**MegaSport**
+- The Match Centre: stats, line-ups on the pitch with the players' faces, events, the table and head-to-head; team pages and news.
+- Alerts for the teams you follow: kick-off, every goal and the final score (except while you watch, everywhere or off).
+- MultiView from the player too; its list of live streams shows at once. The Tables never wait without a cursor.
+
+**And**
+- Local Media is an app of its own on the HUB: your Kodi library with Continue Watching and Next Up, collections, folders and the films and series in folders Kodi has not scanned yet (#46).
+- After a film the TV switches its refresh rate back once — no second black, no HUB in a corner (Amlogic, Fire TV Cube).
+- Lighter on TV boxes: in Lite mode no trailer plays inside the cards.
+- The user guide (HUB Settings > Help & diagnostics) tells all of it.
+
 ## 9.2.0
 
 A new look, MegaIPTV and MegaSport as apps, and MultiView.

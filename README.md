@@ -33,6 +33,21 @@ the links to play, subtitle add-ons bring the subtitles.
 MegaNexus is free for personal use. It does not host or provide any media: it plays what your own
 accounts, servers and add-ons give you.
 
+## 🆕 MegaNexus 10.0 — your phone, badges and themes
+
+- **RemotePlay** — scan the QR code on the TV and your phone is the remote. Browse MegaNexus, MegaIPTV, MegaSport,
+  YouTube, Music, Plex, Jellyfin, Emby and Local Media on the phone and play on the TV — or tap *Watch here* and it plays
+  on the phone itself, straight from your debrid service. 14 days free, then a Lifetime licence on Ko-fi.
+- **Badges on every title** — what it is, its genres in their colours, Ongoing / Tomorrow, the episode's and season's
+  dates, the time left. Text only, Pills or Soft.
+- **Six themes** — Royal Neon, Nexus Blue, Midnight OLED, Ember, Aurora and Crimson Velvet — and icon packs in the
+  theme's two colours; smooth animations; *Trending now on TMDB* on the top row and the HUB.
+- **MegaSport goes deeper** — the Match Centre (stats, line-ups with the players' faces, events, tables, head-to-head),
+  team pages and alerts for the teams you follow.
+- **Local Media** — your Kodi library as an app of its own on the HUB, with Continue Watching and Next Up.
+
+Everything new is in the **[CHANGELOG](CHANGELOG.md)**.
+
 ## 🆕 MegaNexus 9.2 — the new look
 
 The look we set as our next goal is here: bigger cards, the title across the whole screen, every app a tile on the HUB,
@@ -127,12 +142,15 @@ film, series and actor quiz from TMDB; **Poker** is Texas Hold'em at a 3D table,
 - **MultiView** — two to four channels and streams in one picture: the tile under the cursor is the one you hear, OK plays it alone. At most one IPTV channel (a provider serves one connection), the others live streams of your sport add-ons. Needs ffmpeg — on CoreELEC / LibreELEC the *ffmpeg tools* add-on of their repository.
 
 ### 📱 Your phone does the typing
+- **RemotePlay** — the phone as a remote for everything on the TV, its apps on the phone, and *Watch here* to play on
+  the phone itself (its own licence: 14 days free, then Lifetime on Ko-fi).
 - **Set up on phone** — scan a QR code and set up accounts, add-ons, API keys, collections and the look from your phone.
 - **Write with phone** — every on-screen keyboard takes text from your phone.
 - **User guide** and **Report a problem** — the guide on the TV, and a report that sends the Kodi log with personal data removed.
 
 ### 🎨 Make it yours
-- **Light, Dark and Dim** themes; your own wallpaper with colours that follow it.
+- **Six themes** (Royal Neon, Nexus Blue, Midnight OLED, Ember, Aurora, Crimson Velvet) and icon packs in their two
+  colours; the HUB behind *Trending now on TMDB* or a picture of your own.
 - **Three sets of letters** — Barlow, Poppins and Fira Sans, with an outline over pictures; every description shows whole lines. Words in a script they lack come in English from TMDB, never as boxes.
 - **Subtitles in the same letters**, in four sizes.
 - **MegaNexus Ambient** — a Google TV-style screensaver with clock, weather and calendar widgets, over your picture, a slideshow or a video sent from your phone.
@@ -170,7 +188,7 @@ Windows, Linux or macOS. A debrid account is recommended for fast streams.
 3. **Add-ons → Install from repository → MegaNexus Repository → Video add-ons → MegaNexus Hub**.
 4. The interface, skin and screensaver install themselves. When Kodi asks to keep the MegaNexus skin, answer **Yes**.
 
-**Or from the zip:** download **`MegaNexus-Complete-9.2.0.zip`** from
+**Or from the zip:** download **`MegaNexus-Complete-10.0.0.zip`** from
 [Releases](https://github.com/MegaNexusMediaPlayer/MegaNexus/releases/latest) (not GitHub's
 "Source code" archive) → **Add-ons → Install from zip file**.
 
@@ -258,7 +276,7 @@ films itself.
 - 💬 Questions, setups and ideas: **[r/MegaNexus](https://www.reddit.com/r/MegaNexus/)**
 - 🐞 Found a bug? **HUB Settings → Help & diagnostics → Report a problem** sends it with the Kodi log (personal data removed), or open a **[GitHub issue](https://github.com/MegaNexusMediaPlayer/MegaNexus/issues)**.
 - 🛠️ Want to help? See **[CONTRIBUTING.md](CONTRIBUTING.md)**.
-- ☕ Like it? **[Buy me a coffee on Ko-fi](https://ko-fi.com/master100janovic)** — optional; MegaNexus is free for personal use.
+- ☕ Like it? **[Buy me a coffee on Ko-fi](https://ko-fi.com/master100janovic)** — MegaNexus is free for personal use; RemotePlay's Lifetime licence on Ko-fi is how you keep its development going.
 
 ## 📄 License
 
