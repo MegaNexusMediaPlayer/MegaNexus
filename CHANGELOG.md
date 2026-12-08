@@ -1,5 +1,24 @@
 # Changelog
 
+## 10.1.0
+
+The phone gets MegaNexus' big heroes everywhere, MegaSport gets real arenas, and a round of fixes on the TV.
+
+**RemotePlay — the phone**
+- A simple entrance with our logo; each app grows out of its HUB tile and its logo flies up into the top pill.
+- Every screen, pill and button in your theme's two colours — all six themes, the watched ticks and the poster pills too. Pills glow softly, with no hard edge anywhere.
+- Every page opens on a big hero like MegaNexus' own: Library (each service in its colour and logo, its newest pictures), Calendar (the day and month, swiped day by day), collections with their own logo and pictures, see-all pages, IPTV films, series and channels (a channel with no picture gets one made of its logo).
+- IPTV films and series show their big picture at once; IPTV groups show their channels' logos; a broken channel logo shows its name.
+- MegaSport: clubs and matches open on their sport's arena (from the stand on a phone lying down, from above on an upright one), then the club's news picture. Line-ups on new pitches, courts, rinks, cages and rings; tap the field for full screen and pinch to zoom — the names keep their size, so they never cover each other. Each side in its kit colour.
+- Landscape: the top pill as wide as the rest, the big pictures' logos and words in the middle, the Remote opens again.
+- RemotePlay works on Android (Kodi 21).
+
+**On the TV**
+- A TV's own remote (HDMI-CEC) opens the HUB's apps with OK; Menu or Options moves and hides them.
+- MegaIPTV's guide fills the hours your list's own guide leaves empty, and Kodi takes the new guide at once.
+- Season numbers and the episode ratings screen take the theme's colours; the season circle shows only on focus.
+- MegaSport's pages stand in their sport's arena; the line-ups use the new surfaces.
+
 ## 10.0.0
 
 RemotePlay on your phone, badges on every title, six themes and a deeper MegaSport.

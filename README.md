@@ -33,6 +33,15 @@ the links to play, subtitle add-ons bring the subtitles.
 MegaNexus is free for personal use. It does not host or provide any media: it plays what your own
 accounts, servers and add-ons give you.
 
+## 🆕 MegaNexus 10.1 — heroes everywhere and real arenas
+
+- **The phone looks like MegaNexus** — every page opens on a big hero: Library and Calendar, collections with their own
+  logo and pictures, IPTV films, series and channels. Every screen, pill and button in your theme's two colours.
+- **MegaSport in its arenas** — clubs and matches open on their sport's arena, on the TV and on the phone. New pitches,
+  courts, rinks, cages and rings for the line-ups; on the phone tap the field and pinch to zoom.
+- **And** — RemotePlay on Android, the TV's own remote opens the HUB's apps with OK, MegaIPTV's guide fills the empty
+  hours, season numbers and ratings in the theme's colours.
+
 ## 🆕 MegaNexus 10.0 — your phone, badges and themes
 
 - **RemotePlay** — scan the QR code on the TV and your phone is the remote. Browse MegaNexus, MegaIPTV, MegaSport,
@@ -188,7 +197,7 @@ Windows, Linux or macOS. A debrid account is recommended for fast streams.
 3. **Add-ons → Install from repository → MegaNexus Repository → Video add-ons → MegaNexus Hub**.
 4. The interface, skin and screensaver install themselves. When Kodi asks to keep the MegaNexus skin, answer **Yes**.
 
-**Or from the zip:** download **`MegaNexus-Complete-10.0.0.zip`** from
+**Or from the zip:** download **`MegaNexus-Complete-10.1.0.zip`** from
 [Releases](https://github.com/MegaNexusMediaPlayer/MegaNexus/releases/latest) (not GitHub's
 "Source code" archive) → **Add-ons → Install from zip file**.
 
