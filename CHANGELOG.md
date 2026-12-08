@@ -1,5 +1,20 @@
 # Changelog
 
+## 10.1.1
+
+Fixes for the phone after 10.1.0.
+
+- The top pill finds your TV's name and its days or Premium again when the page was opened before the TV (it kept "Device").
+- The opening animations reach under Safari's bottom bar — the posters no longer show through below them.
+- A club's and a match's hero behaves like a title's: pull it down and its arena grows; scroll and it stays behind.
+- MegaSport's hero shows the sport on now (your add-ons' events, live first, or today's matches) on a phone that has not opened anything yet — e.g. RemotePlay added to the Home Screen.
+- A film's or a series' page opens on its logo — no more flash of its name first.
+- Pictures come much quicker: TMDB's full-size pictures (1.5 MB and more) now reach the phone in its size (about 120 KB).
+- Everything opens at once again: the top pill's turning light kept the phone busy all the time (about a tenth of its power) and slowed posters, heroes and collections — it now turns on the graphics chip.
+- A film's or series' hero shows one picture, never one and then another.
+- Browse all of collections opens on their pictures, each with its logo.
+- Chrome on Android: RemotePlay has an app manifest and icons. Chrome installs apps only from HTTPS addresses — on your home network (http://…) turn on chrome://flags › "Insecure origins treated as secure" for the TV's address, or use Add to Home screen › Create shortcut.
+
 ## 10.1.0
 
 The phone gets MegaNexus' big heroes everywhere, MegaSport gets real arenas, and a round of fixes on the TV.
