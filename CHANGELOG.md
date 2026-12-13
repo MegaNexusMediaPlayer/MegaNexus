@@ -1,5 +1,53 @@
 # Changelog
 
+## 10.2.0
+
+Music like a real music player, Favourite songs and playlists, server mode, auto off — and YouTube, Watch here and big screens on the phone. And smooth playback with the player menu open on every box.
+
+**Smoother playback with the player menu**
+- A Home you left for a film no longer costs anything while the film plays. Kodi kept working through all of Home's rows with every picture, even though Home was closed — now its rows rest until you come back.
+- The opening screen is let go once Home is up (it stayed in memory, and in Kodi's work, for the whole visit).
+- The round player buttons no longer scroll their hidden names when focused — that redrew the screen on every picture.
+- Raspberry Pi 5 with Dolby Vision: the player's shade is plain black, so no bands show through it.
+
+**Music**
+- Now playing on the phone: the song's cover big over its own colours, the controls under its name, and the whole list of what plays next. The picture changes with the song; Back leaves the small bar at the foot as before.
+- Up next: swipe a song right to like it, left to take it out of the queue — a strip under it says which. The queue fills itself: with 15 songs left it adds songs like the one playing, from your artists and from your Favourite songs, up to about 50.
+- Favourite songs and playlists of your own, the same on the TV and the phone: the heart on Now playing and on the small player (on the TV too), a long press on any song (the menu key on the TV) — add to Favourite songs, add to a playlist or a new one, take a song out, rename or remove a playlist. Liked songs wear a heart on their poster, as watched films wear a tick.
+- On the TV, Now playing has a queue button: what plays next in MegaNexus' own page — Play now, Move up, Move down, Remove, the heart. Music's menus are MegaNexus' own, in the theme's colours.
+- The song's quality on Now playing — on the TV as Kodi plays it (e.g. FLAC · 24-bit / 96 kHz · Lossless · 2304 kbps), on the phone too.
+- Your own songs (your folders, Kodi's music library) play on the phone, sent by MegaNexus as they are — a FLAC stays FLAC; WMA, APE, AIFF and DSD are made FLAC on the way. Songs from your sources and cloud already reach the phone as the original file.
+- Songs follow one another at once: the next song's address is asked 30 seconds ahead. No fades any more — on the phone or the TV, MegaNexus never changes the volume.
+- The heart is in every icon pack (Classic, Apple TV, Neon, Retro, Duo). No white dot on the song's bar (its fill shows where the song is; it still seeks).
+- Artists and Playlists screens on the phone show their pictures in the hero; Playlists lists yours first.
+
+**Server mode and auto off**
+- Server mode: when a phone connects, a card in the corner offers to turn the TV off (over CEC) — or, on a computer, the screen black — while MegaNexus keeps serving the phone. Wake TV from the phone, any key, or the power menu brings it back. One offer per session; a phone that said No is not asked again for 12 hours, and nothing is offered while anything plays.
+- Settings › RemotePlay › Server mode: Auto (the TV off on CoreELEC / LibreELEC / Raspberry Pi and other devices where Kodi drives the TV over CEC, the screen black elsewhere), TV off over CEC, or Black screen.
+- HUB Settings › Power & auto off: after 30 minutes to 3 hours with nothing playing, no key and no phone, MegaNexus suspends, shuts down, closes Kodi — or only turns the screen off. A card counts the last minute down; any key keeps it on.
+
+**RemotePlay**
+- After the 14-day trial the phone shows a page with the Ko-fi Lifetime link and opens again by itself once Lifetime is given (no refresh needed); the last three days show a note once a day.
+- The screen after a film shows only on the device whose player stopped: on the phone its own (next episode tile or similar posters, Send review, Resume, Rewatch, Exit), on the TV a row with Resume.
+- Watch here: a faster first source and a quick move to the next one, pieces cut at the film's keyframes, the place kept after changing the sound, wrong (too long) files passed over, resume across IMDb / TMDB ids.
+
+**RemotePlay — the phone**
+- YouTube starts in about two seconds on iPhone, Android and Chrome on a PC: MegaNexus passes YouTube's own stream on as it is (no re-making it), and the full player plays its sound.
+- YouTube plays the video's original sound, not one of YouTube's AI dubs. Settings › YouTube › Sound picks a dubbed language instead when a video has one — on the TV and on the phone.
+- Watch here opens under a hero — the picture and logo of the page you came from — with the video in the middle, never bigger than the screen allows. The subtitle and sound pills are the size of the other buttons.
+- Big screens (a PC, a tablet lying down): pills, matches, tables, episodes and sources sit in the middle; the Apps are full size, three across.
+- Search grows out of the magnifier over the whole screen; its results open on their own screen with a hero.
+- Pages with no picture of their own — channels you follow, a channel, IPTV groups, artists, playlists, a server's views — take their cards' pictures.
+- Watch here: a tap while the film is still being prepared now takes that preparation instead of starting a second one next to it. A film's link is prepared only once its page has stayed open three seconds, one film at a time — paging through titles asks your debrid service nothing.
+- The plan in the top pill no longer shows its two words over each other; a focus ring follows the pill's shape.
+- Chrome on Android: chrome://flags alone does not give a full-screen app (Chrome builds installed apps only for HTTPS addresses) — a proper fix is planned.
+
+**On the TV**
+- MegaSport: a club's news can be reached with the remote (Overview: down from the tabs, right from the form).
+- Settings › YouTube › Sound: the original or a dubbed language for Kodi's YouTube add-on.
+- The player says Dolby Vision when your box turns HDR10 or SDR into Dolby Vision (CB1, LibreELEC Hades, CoreELEC VS10).
+- The screen after a film stays until Exit or Back, also when the phone started the film.
+
 ## 10.1.1
 
 Fixes for the phone after 10.1.0.

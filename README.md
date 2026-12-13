@@ -33,6 +33,19 @@ the links to play, subtitle add-ons bring the subtitles.
 MegaNexus is free for personal use. It does not host or provide any media: it plays what your own
 accounts, servers and add-ons give you.
 
+## 🆕 MegaNexus 10.2 — a real music player, and smooth on every box
+
+- **Music like a real music player** — Now playing on the phone with the cover, the controls and the whole queue; swipe a
+  song right to like it, left to take it out; Favourite songs and your own playlists on the TV and the phone; the song's
+  quality (FLAC · 24-bit / 96 kHz) on Now playing; your own music on the phone in full quality.
+- **Smooth with the player menu, on every box** — a film started from MegaNexus no longer stutters when you open the
+  player menu: Home's rows rest while the film plays.
+- **Server mode and auto off** — the TV off while MegaNexus serves your phone; suspend or shut down after a while with
+  nothing playing.
+- **And** — YouTube on the phone in two seconds with its original sound, Watch here under a hero, big screens laid out
+  for them. Raspberry Pi 5 owners: full Dolby Vision with our free
+  [PiDV-FEL](https://github.com/MegaNexusMediaPlayer/PiDV-FEL) build.
+
 ## 🆕 MegaNexus 10.1 — heroes everywhere and real arenas
 
 - **The phone looks like MegaNexus** — every page opens on a big hero: Library and Calendar, collections with their own
@@ -197,7 +210,7 @@ Windows, Linux or macOS. A debrid account is recommended for fast streams.
 3. **Add-ons → Install from repository → MegaNexus Repository → Video add-ons → MegaNexus Hub**.
 4. The interface, skin and screensaver install themselves. When Kodi asks to keep the MegaNexus skin, answer **Yes**.
 
-**Or from the zip:** download **`MegaNexus-Complete-10.1.1.zip`** from
+**Or from the zip:** download **`MegaNexus-Complete-10.2.0.zip`** from
 [Releases](https://github.com/MegaNexusMediaPlayer/MegaNexus/releases/latest) (not GitHub's
 "Source code" archive) → **Add-ons → Install from zip file**.
 
