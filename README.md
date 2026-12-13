@@ -35,6 +35,12 @@ accounts, servers and add-ons give you.
 
 ## 🆕 MegaNexus 10.2 — a real music player, and smooth on every box
 
+- **New in 10.2.1: Studio** — a new app on the phone that shows your film's Dolby Vision and HDR exactly as the stream
+  sends it: scene brightness as a live graph, the colourist's trims, the reshaping curves, the mastering display and what
+  goes to the TV. On a Raspberry Pi 5 with [PiDV-FEL](https://github.com/MegaNexusMediaPlayer/PiDV-FEL) its Dolby Vision
+  settings change live. Phones now stay paired through updates, and a damaged settings file repairs itself.
+- **LibreELEC: Flatpak apps on the HUB** — a long OK on the apps row adds a browser, YouTube for TVs and other Flatpak apps,
+  each with a tile in its own colours.
 - **Music like a real music player** — Now playing on the phone with the cover, the controls and the whole queue; swipe a
   song right to like it, left to take it out; Favourite songs and your own playlists on the TV and the phone; the song's
   quality (FLAC · 24-bit / 96 kHz) on Now playing; your own music on the phone in full quality.
@@ -210,7 +216,7 @@ Windows, Linux or macOS. A debrid account is recommended for fast streams.
 3. **Add-ons → Install from repository → MegaNexus Repository → Video add-ons → MegaNexus Hub**.
 4. The interface, skin and screensaver install themselves. When Kodi asks to keep the MegaNexus skin, answer **Yes**.
 
-**Or from the zip:** download **`MegaNexus-Complete-10.2.0.zip`** from
+**Or from the zip:** download **`MegaNexus-Complete-10.2.1.zip`** from
 [Releases](https://github.com/MegaNexusMediaPlayer/MegaNexus/releases/latest) (not GitHub's
 "Source code" archive) → **Add-ons → Install from zip file**.
 

@@ -1,5 +1,30 @@
 # Changelog
 
+## 10.2.1
+
+Studio on the phone — your film's Dolby Vision and HDR, exactly as the source sends it. Phones stay paired through updates, and a broken settings file repairs itself.
+
+**Studio (new app on the phone)**
+- Apps › Studio shows the picture that plays now: Dolby Vision profile, level, FEL / MEL, CM v2.9 / v4.0, the video and the screen.
+- Scene brightness (L1) as a live graph — darkest, average and brightest light of each shot, on the PQ scale with nits.
+- Source and mastering: the mastering display with its colour triangle against BT.2020, P3 and BT.709 (Profile 5: the source primaries of L9), MaxCLL / MaxFALL, L4, L5 active area, L6, L9, L11.
+- Trims: every L2 and L8 target display (in nits), L3 offsets — each value with its change from neutral.
+- Reshaping curves: the RPU's mapping of luma and both chroma channels, computed as libplacebo computes it; the FEL's NLQ values. Every value is read from the stream's own metadata and checked against FFmpeg.
+- CoreELEC: what goes to the TV (Dolby Vision, HDR10, SDR or bypass, the HDMI mode, EOTF and colourimetry), whether the box changed the metadata, single- or two-track dual layer, HDR10+.
+- Raspberry Pi 5 with PiDV-FEL (1.0.1 and later): the engine's GPU time per picture and its reconstruction, and the Dolby Vision settings changed live — enhancement layer, upscale, chroma MMR, filters, infoframe, CM v4.0 metadata, L2 trims — for this video or for every video.
+- Where it works: PiDV-FEL, CoreELEC 22, CoreELEC avdvplus and the x86 Dolby Vision LibreELEC builds give everything; CoreELEC cpm / P3i give L1, L5, L6 and the source range; other boxes show the HDR type and the video. Studio is part of RemotePlay (the phone), not of the TV.
+
+**LibreELEC: Flatpak apps on the HUB** (came with 10.2.0, listed here at last)
+- On LibreELEC and its builds (also PiDV-FEL), a long OK on the HUB's apps row offers **Add an app (Flatpak)**: the Flatpak apps of LibreELEC's repository — a web browser, YouTube for TVs and others. Kodi installs the one you pick.
+- Every Flatpak app installed gets its own HUB tile, made like MegaNexus' own: two colours taken from its icon, its logo in the middle, lit when focused. It goes to the end of the apps row and moves like the others.
+
+**RemotePlay**
+- A paired phone stays paired when Kodi restarts or MegaNexus updates. While RemotePlay's licence check was starting or stopping, a phone that asked just then was told it was not paired and forgot its pairing — now it waits a moment and carries on. Paired again anyway, it takes its old place in the list.
+
+**Fixes**
+- A settings file Kodi could no longer read — cut off when Kodi was stopped or the power went while it was saving — left every choice at its default and refused to save any change (GitHub #60: AIOMetadata rows stuck as cards, "Show as" could not be changed). MegaNexus now keeps a copy of the last good settings and repairs the file at start, with everything the damaged file still holds.
+- Dolby Vision diagnostics on the Raspberry Pi 5 show the real profile and FEL / MEL instead of "unknown", and what PiDV-FEL's engine does.
+
 ## 10.2.0
 
 Music like a real music player, Favourite songs and playlists, server mode, auto off — and YouTube, Watch here and big screens on the phone. And smooth playback with the player menu open on every box.
