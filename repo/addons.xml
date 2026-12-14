@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.meganexus" name="MegaNexus Hub" version="10.2.2" provider-name="MegaNexus">
+<addon id="plugin.video.meganexus" name="MegaNexus Hub" version="10.2.3" provider-name="MegaNexus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="xbmc.gui" version="5.17.0" />
@@ -17,17 +17,17 @@
     <summary lang="en_GB">MegaNexus Hub: the backend and the complete MegaNexus installer.</summary>
     <description lang="en_GB">Backend for the MegaNexus interface and skin. Metadata add-ons supply catalog metadata; individually enabled stream add-ons supply sources in their original order. Includes local component installation, account sync, Continue Watching and playback services. Manual bundle ZIP updates only.</description>
     <disclaimer lang="en_GB">The author of this addon does not host any of the content which is found and has no affiliation with any of the content providers. The author is in no way affiliated with Kodi, Team Kodi, or the XBMC Foundation.</disclaimer>
-    <news>MegaNexus 10.2.2 - MegaNexus Rewind, your year in films and shows: a story on the phone and on the TV (HUB > Apps > Rewind) from every tracking service, who you are as a viewer, share cards and a video of your year, and two Rewind collections on Home under Continue Watching. Subtitle timing with the lines in view, on the TV and on the phone. RemotePlay belongs to a profile. MegaNexus 10.2.1 - Studio, a new app on the phone: the playing picture's Dolby Vision and HDR - scene brightness, trims, the exact reshaping curves, mastering and what goes to the TV; on a Raspberry Pi 5 with PiDV-FEL its Dolby Vision settings change live. A paired phone stays paired when Kodi restarts or MegaNexus updates. A settings file Kodi could no longer read (every choice back to its default and nothing saved, e.g. rows stuck as cards) is repaired at start. LibreELEC: Flatpak apps on the HUB (long OK on the apps row).</news>
+    <news>MegaNexus 10.2.3 - Rewind collections show their tiles, artwork and logo on the phone too, and always in the look you chose. MegaNexus 10.2.2 - MegaNexus Rewind, your year in films and shows: a story on the phone and on the TV (HUB > Apps > Rewind) from every tracking service, who you are as a viewer, share cards and a video of your year, and two Rewind collections on Home under Continue Watching. Subtitle timing with the lines in view, on the TV and on the phone. RemotePlay belongs to a profile. MegaNexus 10.2.1 - Studio, a new app on the phone: the playing picture's Dolby Vision and HDR - scene brightness, trims, the exact reshaping curves, mastering and what goes to the TV; on a Raspberry Pi 5 with PiDV-FEL its Dolby Vision settings change live. A paired phone stays paired when Kodi restarts or MegaNexus updates. A settings file Kodi could no longer read (every choice back to its default and nothing saved, e.g. rows stuck as cards) is repaired at start. LibreELEC: Flatpak apps on the HUB (long OK on the apps row).</news>
     <assets>
       <icon>resources/media/meganexus_icon.png</icon>
       <fanart>resources/media/meganexus_fanart.png</fanart>
     </assets>
   </extension>
 </addon>
-<addon id="script.meganexus" name="MegaNexus" version="10.2.2" provider-name="MegaNexus">
+<addon id="script.meganexus" name="MegaNexus" version="10.2.3" provider-name="MegaNexus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
-    <import addon="plugin.video.meganexus" version="10.2.2" />
+    <import addon="plugin.video.meganexus" version="10.2.3" />
   </requires>
   <extension point="xbmc.python.script" library="ui_entry.py">
     <provides>executable</provides>
@@ -44,10 +44,10 @@
     </assets>
   </extension>
 </addon>
-<addon id="skin.meganexus" version="10.2.2" name="MegaNexus Skin" provider-name="MegaNexus; Kodi foundation by Team Kodi">
+<addon id="skin.meganexus" version="10.2.3" name="MegaNexus Skin" provider-name="MegaNexus; Kodi foundation by Team Kodi">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
-    <import addon="script.meganexus" version="10.2.2" />
+    <import addon="script.meganexus" version="10.2.3" />
   </requires>
   <extension point="xbmc.gui.skin" debugging="false">
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
@@ -63,10 +63,10 @@
     </assets>
   </extension>
 </addon>
-<addon id="screensaver.meganexus" name="MegaNexus Screensaver" version="10.2.2" provider-name="MegaNexus">
+<addon id="screensaver.meganexus" name="MegaNexus Screensaver" version="10.2.3" provider-name="MegaNexus">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
-    <import addon="script.meganexus" version="10.2.2" />
+    <import addon="script.meganexus" version="10.2.3" />
   </requires>
   <extension point="xbmc.ui.screensaver" library="saver_entry.py" />
   <extension point="xbmc.addon.metadata">
