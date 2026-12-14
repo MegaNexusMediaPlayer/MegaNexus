@@ -1,5 +1,10 @@
 # Changelog
 
+## 10.2.3
+
+- Rewind collections on the phone: their tiles, their artwork at the top of the page and their logo now show in RemotePlay too (the pictures drawn on the box were left out).
+- Rewind collections on Home always wear the look you chose: after the pictures are drawn, every collection takes that look's own tile, artwork and logo (collections added earlier kept an older drawing).
+
 ## 10.2.2
 
 MegaNexus Rewind — your year in films and shows, on the phone and on the TV, with its own collections on Home and the music of your year. Subtitle timing you can see, and RemotePlay that belongs to a profile.
