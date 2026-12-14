@@ -1,5 +1,25 @@
 # Changelog
 
+## 10.2.2
+
+MegaNexus Rewind — your year in films and shows, on the phone and on the TV, with its own collections on Home and the music of your year. Subtitle timing you can see, and RemotePlay that belongs to a profile.
+
+**MegaNexus Rewind**
+- Your year as a story, made from every tracking service you use (Trakt, Simkl, Nuvio, MDBList, WeTrakr, AniList, MyAnimeList and MegaNexus itself): hours watched, your busiest month and day, your top show and binge, your longest streak and biggest day, your longest film, your genres and decade, your actor and director of the year, your top five shows and films, your first and last title — and who you are as a viewer, one name from many, with its own icon.
+- On the phone (RemotePlay › Apps › Rewind): the full story; "Take it with you" makes share cards in four styles and a video of your year; once you have seen it, sharing and Home are right under Play. A note in the top pill says when your Rewind is here.
+- On the TV (HUB › Apps › Rewind): the story to watch, Left / Right to move, OK to hold. Once a year the HUB or MegaNexus Home tells you it is here — not if you already opened it.
+- Music: your year's own themes — your top show's opening, your longest film's score, your actor's film… — found on YouTube as the story reaches them and ready before their slide. On the TV only the sound is played (no loading circle); the phone has a sound button, the TV's Menu key turns it off. Without YouTube's add-on Rewind simply plays without music.
+
+**Rewind collections on Home**
+- Every Rewind list is a collection of its own under Continue Watching — Starring your actor, Directed by your director, your genre's films and shows of the year, the best of your decade, the year's top movies, box office giants, breakout shows, hidden gems and more — each full of titles, and any of them can become a row. First comes Rewind <year>, the whole year with every row inside.
+- Each one is drawn on your box from your own year: a landscape tile, its own artwork above the rows and its name as a logo. Choose the look on the phone — Big year, Cinema, Editorial, Scope, Glow, Collage or Mosaic. Everything is in English.
+
+**Subtitles**
+- Subtitle timing with the lines in view, on the TV and on the phone: move them earlier or later in 0.1 s steps, or pick the line that is being spoken now — the subtitle is written again with every line in its new place.
+
+**RemotePlay**
+- A phone belongs to a profile: paired once, it chooses whose it is (with the profile's PIN). It works for its own profile only, and its Rewind is always its own.
+
 ## 10.2.1
 
 Studio on the phone — your film's Dolby Vision and HDR, exactly as the source sends it. Phones stay paired through updates, and a broken settings file repairs itself.

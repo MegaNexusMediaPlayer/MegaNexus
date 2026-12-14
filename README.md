@@ -33,6 +33,17 @@ the links to play, subtitle add-ons bring the subtitles.
 MegaNexus is free for personal use. It does not host or provide any media: it plays what your own
 accounts, servers and add-ons give you.
 
+## 🆕 MegaNexus 10.2.2 — Rewind: your year in films and shows
+
+- **MegaNexus Rewind** — your year, made from every tracking service you use, as a story on your phone (RemotePlay ›
+  Apps › Rewind) and on your TV (HUB › Apps › Rewind): hours watched, your top show and biggest binge, your longest film,
+  your actor and director of the year, your top fives — and who you are as a viewer. Share cards and a video of your
+  year, and the music of your own year playing along.
+- **Rewind collections on Home** — every list becomes a collection of its own under Continue Watching (Starring your
+  actor, your genre of the year, the year's top movies, box office giants, hidden gems…), each drawn on your box from your
+  own year with its own tile, artwork and logo. Choose the look on your phone; any collection can become a row.
+- **Subtitle timing you can see**, and **RemotePlay belongs to a profile**.
+
 ## 🆕 MegaNexus 10.2 — a real music player, and smooth on every box
 
 - **New in 10.2.1: Studio** — a new app on the phone that shows your film's Dolby Vision and HDR exactly as the stream
@@ -216,7 +227,7 @@ Windows, Linux or macOS. A debrid account is recommended for fast streams.
 3. **Add-ons → Install from repository → MegaNexus Repository → Video add-ons → MegaNexus Hub**.
 4. The interface, skin and screensaver install themselves. When Kodi asks to keep the MegaNexus skin, answer **Yes**.
 
-**Or from the zip:** download **`MegaNexus-Complete-10.2.1.zip`** from
+**Or from the zip:** download **`MegaNexus-Complete-10.2.2.zip`** from
 [Releases](https://github.com/MegaNexusMediaPlayer/MegaNexus/releases/latest) (not GitHub's
 "Source code" archive) → **Add-ons → Install from zip file**.
 
