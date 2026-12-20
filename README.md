@@ -317,6 +317,15 @@ films itself.
 - 🛠️ Want to help? See **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 - ☕ Like it? **[Buy me a coffee on Ko-fi](https://ko-fi.com/master100janovic)** — MegaNexus is free for personal use; RemotePlay's Lifetime licence on Ko-fi is how you keep its development going.
 
+## 🔗 Trakt and TMDB
+
+- MegaNexus uses Trakt but is not endorsed or certified by Trakt.
+- MegaNexus Collections uses Trakt but is not endorsed or certified by Trakt.
+- This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+[MegaNexus Collections](https://collections.diglabs.uk) only reads your Trakt account and never changes it — see its
+[privacy page](https://collections.diglabs.uk/privacy#trakt).
+
 ## 📄 License
 
 MegaNexus is an original project under the **[MegaNexus License](LICENSE.md)**: free for personal
