@@ -1,5 +1,15 @@
 # Changelog
 
+## 10.2.5
+
+Happy New Year from the MegaNexus team — and RemotePlay is now free for everyone.
+
+- **RemotePlay is free**: no trial, no licence, no sign-in. Open RemotePlay on the TV, scan the QR code and the phone is your remote, with every app and Watch here. A device whose trial had ended works again; a phone paired before stays paired.
+- RemotePlay asks no licence server any more: the licence code, its account pages and its engine files are gone from MegaNexus. It also works on systems the licence engine had no build for.
+- RemotePlay opens its port on the network only after it was opened on this TV once.
+- The New Year's greeting on the TV, once (HUB or MegaNexus Home, until the end of January).
+- Everyone who supported RemotePlay with a Lifetime licence: thank you.
+
 ## 10.2.3
 
 - Rewind collections on the phone: their tiles, their artwork at the top of the page and their logo now show in RemotePlay too (the pictures drawn on the box were left out).
